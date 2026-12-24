@@ -75,6 +75,36 @@
       ]
     },
     {
+      "repo": "isaacscho/Project-NUEVO",
+      "repo_url": "https://github.com/isaacscho/Project-NUEVO",
+      "default_branch": "main",
+      "stars": 0,
+      "updated_at": "2026-06-15T07:15:59Z",
+      "known": true,
+      "slug": "Yen-group2-project-nuevo",
+      "year": 2026,
+      "section": "Yen",
+      "group": 2,
+      "title": "Project-NUEVO: Autonomous Burger Assembly & Delivery Robot",
+      "authors": [
+        "Isaac Ho",
+        "Neyvary Paredes",
+        "Jenise Hurtado",
+        "Shirley Xiang",
+        "Jeremey Shen",
+        "Sophia Wang"
+      ],
+      "summary": "An autonomous, ROS 2-powered rear-wheel drive robot featuring a sideways manipulator for drive-by burger assembly, LAPF obstacle avoidance, and biometric customer delivery.",
+      "thumbnail_repo_path": "assets/IMG_3436.png",
+      "keywords": [
+        "ROS 2",
+        "Autonomous Navigation",
+        "Computer Vision",
+        "LAPF",
+        "Kinematics"
+      ]
+    },
+    {
       "repo": "andrewyzhuang/Hungr-E",
       "repo_url": "https://github.com/andrewyzhuang/Hungr-E",
       "default_branch": "main",
@@ -228,11 +258,6 @@
     {
       "repo": "hoangduc244/Project-NUEVO",
       "repo_url": "https://github.com/hoangduc244/Project-NUEVO",
-      "reason": "manifest.json not found"
-    },
-    {
-      "repo": "isaacscho/Project-NUEVO",
-      "repo_url": "https://github.com/isaacscho/Project-NUEVO",
       "reason": "manifest.json not found"
     },
     {
