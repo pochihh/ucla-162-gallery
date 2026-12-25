@@ -75,33 +75,32 @@
       ]
     },
     {
-      "repo": "isaacscho/Project-NUEVO",
-      "repo_url": "https://github.com/isaacscho/Project-NUEVO",
+      "repo": "andrewyzhuang/Hungr-E",
+      "repo_url": "https://github.com/andrewyzhuang/Hungr-E",
       "default_branch": "main",
-      "stars": 0,
-      "updated_at": "2026-06-15T07:15:59Z",
+      "stars": 2,
+      "updated_at": "2026-11-01T19:26:45Z",
       "known": true,
-      "slug": "Yen-group2-project-nuevo",
+      "slug": "Yen-group3-hungr-e",
       "year": 2026,
       "section": "Yen",
-      "group": 2,
-      "title": "Project-NUEVO: Autonomous Burger Assembly & Delivery Robot",
+      "group": 3,
+      "title": "Hungr-E",
       "authors": [
-        "Isaac Ho",
-        "Neyvary Paredes",
-        "Jenise Hurtado",
-        "Shirley Xiang",
-        "Jeremey Shen",
-        "Sophia Wang"
+        "Andrew Huang",
+        "Angelina Yalda",
+        "Brianna Bayliss",
+        "Julia Chen",
+        "Thu Phung",
+        "Xue Li Weng"
       ],
-      "summary": "An autonomous, ROS 2-powered rear-wheel drive robot featuring a sideways manipulator for drive-by burger assembly, LAPF obstacle avoidance, and biometric customer delivery.",
-      "thumbnail_repo_path": "assets/IMG_3436.png",
+      "summary": "A great creation",
+      "thumbnail_repo_path": "assets/hungre.jpg",
       "keywords": [
         "ROS 2",
-        "Autonomous Navigation",
+        "Motion Planning",
         "Computer Vision",
-        "LAPF",
-        "Kinematics"
+        "Mobile Manipulation"
       ]
     },
     {
@@ -202,11 +201,6 @@
       "reason": "manifest.json not found"
     },
     {
-      "repo": "andrewyzhuang/Hungr-E",
-      "repo_url": "https://github.com/andrewyzhuang/Hungr-E",
-      "reason": "manifest.json not found"
-    },
-    {
       "repo": "Cahil1/Project-NUEVO",
       "repo_url": "https://github.com/Cahil1/Project-NUEVO",
       "reason": "manifest.json not found"
@@ -234,6 +228,11 @@
     {
       "repo": "hoangduc244/Project-NUEVO",
       "repo_url": "https://github.com/hoangduc244/Project-NUEVO",
+      "reason": "manifest.json not found"
+    },
+    {
+      "repo": "isaacscho/Project-NUEVO",
+      "repo_url": "https://github.com/isaacscho/Project-NUEVO",
       "reason": "manifest.json not found"
     },
     {
