@@ -15,36 +15,6 @@
   "new_repos": [],
   "manifest_repos": [
     {
-      "repo": "lozanoalexm10-droid/Project-NUEVO",
-      "repo_url": "https://github.com/lozanoalexm10-droid/Project-NUEVO",
-      "default_branch": "main",
-      "stars": 2,
-      "updated_at": "2026-06-21T00:34:28Z",
-      "known": true,
-      "slug": "Tsao-group7-project-nuevo",
-      "year": 2026,
-      "section": "Tsao",
-      "group": 7,
-      "title": "MARSY",
-      "authors": [
-        "Todd Bell",
-        "Joanna Do",
-        "Lena Gudikunst",
-        "Janice Hu",
-        "Gerardo Lozano-Miranda",
-        "William Tjandra"
-      ],
-      "summary": "Mobile Autonomous Robotic SYstem — a differential-drive mobile manipulator that drives a multi-segment competition course with LiDAR obstacle avoidance, then uses vision-guided inverse kinematics to pick a marshmallow from one of four cup stacks of varying height.",
-      "thumbnail_repo_path": "thumbnail.png",
-      "keywords": [
-        "ROS2",
-        "Mobile Robot",
-        "Pick and Place",
-        "Computer Vision",
-        "Obstacle Avoidance"
-      ]
-    },
-    {
       "repo": "pinnoce/Project-NUEVO-Group1",
       "repo_url": "https://github.com/pinnoce/Project-NUEVO-Group1",
       "default_branch": "main",
@@ -102,6 +72,35 @@
         "Computer Vision",
         "LAPF",
         "Kinematics"
+      ]
+    },
+    {
+      "repo": "andrewyzhuang/Hungr-E",
+      "repo_url": "https://github.com/andrewyzhuang/Hungr-E",
+      "default_branch": "main",
+      "stars": 2,
+      "updated_at": "2026-11-01T19:26:45Z",
+      "known": true,
+      "slug": "Yen-group3-hungr-e",
+      "year": 2026,
+      "section": "Yen",
+      "group": 3,
+      "title": "Hungr-E",
+      "authors": [
+        "Andrew Huang",
+        "Angelina Yalda",
+        "Brianna Bayliss",
+        "Julia Chen",
+        "Thu Phung",
+        "Xue Li Weng"
+      ],
+      "summary": "A great creation",
+      "thumbnail_repo_path": "assets/hungre.jpg",
+      "keywords": [
+        "ROS 2",
+        "Motion Planning",
+        "Computer Vision",
+        "Mobile Manipulation"
       ]
     },
     {
@@ -202,11 +201,6 @@
       "reason": "manifest.json not found"
     },
     {
-      "repo": "andrewyzhuang/Hungr-E",
-      "repo_url": "https://github.com/andrewyzhuang/Hungr-E",
-      "reason": "manifest.json not found"
-    },
-    {
       "repo": "Cahil1/Project-NUEVO",
       "repo_url": "https://github.com/Cahil1/Project-NUEVO",
       "reason": "manifest.json not found"
@@ -254,6 +248,11 @@
     {
       "repo": "jucbwright/Project-NUEVO-TsaoG4",
       "repo_url": "https://github.com/jucbwright/Project-NUEVO-TsaoG4",
+      "reason": "manifest.json not found"
+    },
+    {
+      "repo": "lozanoalexm10-droid/Project-NUEVO",
+      "repo_url": "https://github.com/lozanoalexm10-droid/Project-NUEVO",
       "reason": "manifest.json not found"
     },
     {
