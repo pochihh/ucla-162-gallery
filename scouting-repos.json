@@ -105,6 +105,35 @@
       ]
     },
     {
+      "repo": "andrewyzhuang/Hungr-E",
+      "repo_url": "https://github.com/andrewyzhuang/Hungr-E",
+      "default_branch": "main",
+      "stars": 2,
+      "updated_at": "2026-11-01T19:26:45Z",
+      "known": true,
+      "slug": "Yen-group3-hungr-e",
+      "year": 2026,
+      "section": "Yen",
+      "group": 3,
+      "title": "Hungr-E",
+      "authors": [
+        "Andrew Huang",
+        "Angelina Yalda",
+        "Brianna Bayliss",
+        "Julia Chen",
+        "Thu Phung",
+        "Xue Li Weng"
+      ],
+      "summary": "A great creation",
+      "thumbnail_repo_path": "assets/hungre.jpg",
+      "keywords": [
+        "ROS 2",
+        "Motion Planning",
+        "Computer Vision",
+        "Mobile Manipulation"
+      ]
+    },
+    {
       "repo": "yebrian1/Project-NUEVO",
       "repo_url": "https://github.com/yebrian1/Project-NUEVO",
       "default_branch": "main",
@@ -131,34 +160,6 @@
         "LiDAR",
         "Obstacle Avoidance",
         "Computer Vision"
-      ]
-    },
-    {
-      "repo": "jkep-chun/Project-NUEVO",
-      "repo_url": "https://github.com/jkep-chun/Project-NUEVO",
-      "default_branch": "mae162de_sp26",
-      "stars": 1,
-      "updated_at": "2026-07-03T01:42:51Z",
-      "known": true,
-      "slug": "Yen-group7-project-nuevo",
-      "year": 2026,
-      "section": "Yen",
-      "group": 7,
-      "title": "Group 7 Capstone Portfolio",
-      "authors": [
-        "Aren Adamian",
-        "Jacob Chun",
-        "Nima Elyasi",
-        "Alex Kano",
-        "Inderpreet Singh",
-        "Devin VonTickner"
-      ],
-      "summary": "An autonomous differential-drive 'burger' assembly and delivery rover.",
-      "thumbnail_repo_path": "assets/robot.jpg",
-      "keywords": [
-        "AMCL",
-        "CV",
-        "LAPF Path Planning"
       ]
     },
     {
@@ -199,11 +200,6 @@
     {
       "repo": "akashbis3n/Project-NUEVO",
       "repo_url": "https://github.com/akashbis3n/Project-NUEVO",
-      "reason": "manifest.json not found"
-    },
-    {
-      "repo": "andrewyzhuang/Hungr-E",
-      "repo_url": "https://github.com/andrewyzhuang/Hungr-E",
       "reason": "manifest.json not found"
     },
     {
@@ -249,6 +245,11 @@
     {
       "repo": "jaytab5437-alt/Group-6-Project-NUEVO-",
       "repo_url": "https://github.com/jaytab5437-alt/Group-6-Project-NUEVO-",
+      "reason": "manifest.json not found"
+    },
+    {
+      "repo": "jkep-chun/Project-NUEVO",
+      "repo_url": "https://github.com/jkep-chun/Project-NUEVO",
       "reason": "manifest.json not found"
     },
     {
