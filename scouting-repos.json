@@ -15,33 +15,33 @@
   "new_repos": [],
   "manifest_repos": [
     {
-      "repo": "lozanoalexm10-droid/Project-NUEVO",
-      "repo_url": "https://github.com/lozanoalexm10-droid/Project-NUEVO",
+      "repo": "pinnoce/Project-NUEVO-Group1",
+      "repo_url": "https://github.com/pinnoce/Project-NUEVO-Group1",
       "default_branch": "main",
-      "stars": 2,
-      "updated_at": "2026-06-21T00:34:28Z",
+      "stars": 0,
+      "updated_at": "2026-06-12T19:51:57Z",
       "known": true,
-      "slug": "Tsao-group7-project-nuevo",
+      "slug": "Yen-group1-project-nuevo-group1",
       "year": 2026,
-      "section": "Tsao",
-      "group": 7,
-      "title": "MARSY",
+      "section": "Yen",
+      "group": 1,
+      "title": "Autonomous Burger Robot",
       "authors": [
-        "Todd Bell",
-        "Joanna Do",
-        "Lena Gudikunst",
-        "Janice Hu",
-        "Gerardo Lozano-Miranda",
-        "William Tjandra"
+        "Paolo Innocenzi",
+        "Ian Dicks",
+        "Jacob Jaramilla",
+        "Silous Ramelli",
+        "Lorenzo Cova",
+        "Saul Escobedo"
       ],
-      "summary": "Mobile Autonomous Robotic SYstem — a differential-drive mobile manipulator that drives a multi-segment competition course with LiDAR obstacle avoidance, then uses vision-guided inverse kinematics to pick a marshmallow from one of four cup stacks of varying height.",
-      "thumbnail_repo_path": "thumbnail.png",
+      "summary": "A capstone project where we designed and built an autonomous burger assembly robot. Capable of identifying targets (traffic light, customer faces, stop sign), navigating obstacles, and travelling a circuit.",
+      "thumbnail_repo_path": "assets/robot.png",
       "keywords": [
-        "ROS2",
-        "Mobile Robot",
-        "Pick and Place",
-        "Computer Vision",
-        "Obstacle Avoidance"
+        "YOLO 26 vision",
+        "LiDAR",
+        "Autonomous navigation",
+        "ROS",
+        "Burger assembly"
       ]
     },
     {
@@ -104,32 +104,31 @@
       ]
     },
     {
-      "repo": "yebrian1/Project-NUEVO",
-      "repo_url": "https://github.com/yebrian1/Project-NUEVO",
-      "default_branch": "main",
-      "stars": 0,
-      "updated_at": "2026-06-13T03:59:56Z",
+      "repo": "jkep-chun/Project-NUEVO",
+      "repo_url": "https://github.com/jkep-chun/Project-NUEVO",
+      "default_branch": "mae162de_sp26",
+      "stars": 1,
+      "updated_at": "2026-07-03T01:42:51Z",
       "known": true,
-      "slug": "Yen-group4-project-nuevo",
+      "slug": "Yen-group7-project-nuevo",
       "year": 2026,
       "section": "Yen",
-      "group": 4,
-      "title": "Ultimate Burger Assembling and Delivering Robot",
+      "group": 7,
+      "title": "Group 7 Capstone Portfolio",
       "authors": [
-        "Sanjith Menon",
-        "Brian Ye",
-        "Mihir Kulkarni",
-        "Duc Hoang",
-        "Ivy Ma",
-        "Nathan Chu",
-        "Richard Zhou"
+        "Aren Adamian",
+        "Jacob Chun",
+        "Nima Elyasi",
+        "Alex Kano",
+        "Inderpreet Singh",
+        "Devin VonTickner"
       ],
-      "summary": "A LiDAR and camera based robot that assembles and delivers a robot through an obstacle course",
-      "thumbnail_repo_path": "robot_team.jpeg",
+      "summary": "An autonomous differential-drive 'burger' assembly and delivery rover.",
+      "thumbnail_repo_path": "assets/robot.jpg",
       "keywords": [
-        "LiDAR",
-        "Obstacle Avoidance",
-        "Computer Vision"
+        "AMCL",
+        "CV",
+        "LAPF Path Planning"
       ]
     }
   ],
@@ -195,13 +194,13 @@
       "reason": "manifest.json not found"
     },
     {
-      "repo": "jkep-chun/Project-NUEVO",
-      "repo_url": "https://github.com/jkep-chun/Project-NUEVO",
+      "repo": "jucbwright/Project-NUEVO-TsaoG4",
+      "repo_url": "https://github.com/jucbwright/Project-NUEVO-TsaoG4",
       "reason": "manifest.json not found"
     },
     {
-      "repo": "jucbwright/Project-NUEVO-TsaoG4",
-      "repo_url": "https://github.com/jucbwright/Project-NUEVO-TsaoG4",
+      "repo": "lozanoalexm10-droid/Project-NUEVO",
+      "repo_url": "https://github.com/lozanoalexm10-droid/Project-NUEVO",
       "reason": "manifest.json not found"
     },
     {
@@ -217,11 +216,6 @@
     {
       "repo": "ompilson-bd911/Project-NUEVO",
       "repo_url": "https://github.com/ompilson-bd911/Project-NUEVO",
-      "reason": "manifest.json not found"
-    },
-    {
-      "repo": "pinnoce/Project-NUEVO-Group1",
-      "repo_url": "https://github.com/pinnoce/Project-NUEVO-Group1",
       "reason": "manifest.json not found"
     },
     {
@@ -252,6 +246,11 @@
     {
       "repo": "yangjimmy/Project-NUEVO",
       "repo_url": "https://github.com/yangjimmy/Project-NUEVO",
+      "reason": "manifest.json not found"
+    },
+    {
+      "repo": "yebrian1/Project-NUEVO",
+      "repo_url": "https://github.com/yebrian1/Project-NUEVO",
       "reason": "manifest.json not found"
     }
   ]
