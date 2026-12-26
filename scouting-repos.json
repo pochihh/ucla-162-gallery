@@ -75,6 +75,36 @@
       ]
     },
     {
+      "repo": "isaacscho/Project-NUEVO",
+      "repo_url": "https://github.com/isaacscho/Project-NUEVO",
+      "default_branch": "main",
+      "stars": 0,
+      "updated_at": "2026-06-15T07:15:59Z",
+      "known": true,
+      "slug": "Yen-group2-project-nuevo",
+      "year": 2026,
+      "section": "Yen",
+      "group": 2,
+      "title": "Project-NUEVO: Autonomous Burger Assembly & Delivery Robot",
+      "authors": [
+        "Isaac Ho",
+        "Neyvary Paredes",
+        "Jenise Hurtado",
+        "Shirley Xiang",
+        "Jeremey Shen",
+        "Sophia Wang"
+      ],
+      "summary": "An autonomous, ROS 2-powered rear-wheel drive robot featuring a sideways manipulator for drive-by burger assembly, LAPF obstacle avoidance, and biometric customer delivery.",
+      "thumbnail_repo_path": "assets/IMG_3436.png",
+      "keywords": [
+        "ROS 2",
+        "Autonomous Navigation",
+        "Computer Vision",
+        "LAPF",
+        "Kinematics"
+      ]
+    },
+    {
       "repo": "andrewyzhuang/Hungr-E",
       "repo_url": "https://github.com/andrewyzhuang/Hungr-E",
       "default_branch": "main",
@@ -104,6 +134,35 @@
       ]
     },
     {
+      "repo": "yebrian1/Project-NUEVO",
+      "repo_url": "https://github.com/yebrian1/Project-NUEVO",
+      "default_branch": "main",
+      "stars": 0,
+      "updated_at": "2026-06-13T03:59:56Z",
+      "known": true,
+      "slug": "Yen-group4-project-nuevo",
+      "year": 2026,
+      "section": "Yen",
+      "group": 4,
+      "title": "Ultimate Burger Assembling and Delivering Robot",
+      "authors": [
+        "Sanjith Menon",
+        "Brian Ye",
+        "Mihir Kulkarni",
+        "Duc Hoang",
+        "Ivy Ma",
+        "Nathan Chu",
+        "Richard Zhou"
+      ],
+      "summary": "A LiDAR and camera based robot that assembles and delivers a robot through an obstacle course",
+      "thumbnail_repo_path": "robot_team.jpeg",
+      "keywords": [
+        "LiDAR",
+        "Obstacle Avoidance",
+        "Computer Vision"
+      ]
+    },
+    {
       "repo": "jkep-chun/Project-NUEVO",
       "repo_url": "https://github.com/jkep-chun/Project-NUEVO",
       "default_branch": "mae162de_sp26",
@@ -130,6 +189,34 @@
         "CV",
         "LAPF Path Planning"
       ]
+    },
+    {
+      "repo": "colinalchoy-cell/Project-NUEVO",
+      "repo_url": "https://github.com/colinalchoy-cell/Project-NUEVO",
+      "default_branch": "main",
+      "stars": 0,
+      "updated_at": "2026-06-15T22:46:12Z",
+      "known": true,
+      "slug": "Yen-group8-project-nuevo",
+      "year": 2026,
+      "section": "Yen",
+      "group": 8,
+      "title": "Group 8 Example Capstone Portfolio",
+      "authors": [
+        "Colin Choy",
+        "Allison Liu",
+        "Scott Bloom",
+        "Oscar Platt",
+        "Sheryl Anand",
+        "Elizabeth van Blommestein"
+      ],
+      "summary": "Group 8 Autonomous Burger Robot",
+      "thumbnail_repo_path": "ros2_ws/src/robot/Group 8 Burger Bot.png",
+      "keywords": [
+        "SLAM",
+        "LiDAR",
+        "Goes very fast"
+      ]
     }
   ],
   "skipped_repos": [
@@ -154,11 +241,6 @@
       "reason": "manifest.json not found"
     },
     {
-      "repo": "colinalchoy-cell/Project-NUEVO",
-      "repo_url": "https://github.com/colinalchoy-cell/Project-NUEVO",
-      "reason": "manifest.json not found"
-    },
-    {
       "repo": "collinshiang/Project-NUEVO-Team2",
       "repo_url": "https://github.com/collinshiang/Project-NUEVO-Team2",
       "reason": "manifest.json not found"
@@ -176,11 +258,6 @@
     {
       "repo": "hoangduc244/Project-NUEVO",
       "repo_url": "https://github.com/hoangduc244/Project-NUEVO",
-      "reason": "manifest.json not found"
-    },
-    {
-      "repo": "isaacscho/Project-NUEVO",
-      "repo_url": "https://github.com/isaacscho/Project-NUEVO",
       "reason": "manifest.json not found"
     },
     {
@@ -246,11 +323,6 @@
     {
       "repo": "yangjimmy/Project-NUEVO",
       "repo_url": "https://github.com/yangjimmy/Project-NUEVO",
-      "reason": "manifest.json not found"
-    },
-    {
-      "repo": "yebrian1/Project-NUEVO",
-      "repo_url": "https://github.com/yebrian1/Project-NUEVO",
       "reason": "manifest.json not found"
     }
   ]
