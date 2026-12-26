@@ -45,36 +45,6 @@
       ]
     },
     {
-      "repo": "isaacscho/Project-NUEVO",
-      "repo_url": "https://github.com/isaacscho/Project-NUEVO",
-      "default_branch": "main",
-      "stars": 0,
-      "updated_at": "2026-06-15T07:15:59Z",
-      "known": true,
-      "slug": "Yen-group2-project-nuevo",
-      "year": 2026,
-      "section": "Yen",
-      "group": 2,
-      "title": "Project-NUEVO: Autonomous Burger Assembly & Delivery Robot",
-      "authors": [
-        "Isaac Ho",
-        "Neyvary Paredes",
-        "Jenise Hurtado",
-        "Shirley Xiang",
-        "Jeremey Shen",
-        "Sophia Wang"
-      ],
-      "summary": "An autonomous, ROS 2-powered rear-wheel drive robot featuring a sideways manipulator for drive-by burger assembly, LAPF obstacle avoidance, and biometric customer delivery.",
-      "thumbnail_repo_path": "assets/IMG_3436.png",
-      "keywords": [
-        "ROS 2",
-        "Autonomous Navigation",
-        "Computer Vision",
-        "LAPF",
-        "Kinematics"
-      ]
-    },
-    {
       "repo": "andrewyzhuang/Hungr-E",
       "repo_url": "https://github.com/andrewyzhuang/Hungr-E",
       "default_branch": "main",
@@ -101,6 +71,35 @@
         "Motion Planning",
         "Computer Vision",
         "Mobile Manipulation"
+      ]
+    },
+    {
+      "repo": "yebrian1/Project-NUEVO",
+      "repo_url": "https://github.com/yebrian1/Project-NUEVO",
+      "default_branch": "main",
+      "stars": 0,
+      "updated_at": "2026-06-13T03:59:56Z",
+      "known": true,
+      "slug": "Yen-group4-project-nuevo",
+      "year": 2026,
+      "section": "Yen",
+      "group": 4,
+      "title": "Ultimate Burger Assembling and Delivering Robot",
+      "authors": [
+        "Sanjith Menon",
+        "Brian Ye",
+        "Mihir Kulkarni",
+        "Duc Hoang",
+        "Ivy Ma",
+        "Nathan Chu",
+        "Richard Zhou"
+      ],
+      "summary": "A LiDAR and camera based robot that assembles and delivers a robot through an obstacle course",
+      "thumbnail_repo_path": "robot_team.jpeg",
+      "keywords": [
+        "LiDAR",
+        "Obstacle Avoidance",
+        "Computer Vision"
       ]
     },
     {
@@ -202,6 +201,11 @@
       "reason": "manifest.json not found"
     },
     {
+      "repo": "isaacscho/Project-NUEVO",
+      "repo_url": "https://github.com/isaacscho/Project-NUEVO",
+      "reason": "manifest.json not found"
+    },
+    {
       "repo": "jasonliu0346/Project-NUEVO",
       "repo_url": "https://github.com/jasonliu0346/Project-NUEVO",
       "reason": "manifest.json not found"
@@ -269,11 +273,6 @@
     {
       "repo": "yangjimmy/Project-NUEVO",
       "repo_url": "https://github.com/yangjimmy/Project-NUEVO",
-      "reason": "manifest.json not found"
-    },
-    {
-      "repo": "yebrian1/Project-NUEVO",
-      "repo_url": "https://github.com/yebrian1/Project-NUEVO",
       "reason": "manifest.json not found"
     }
   ]
