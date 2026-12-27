@@ -21,7 +21,7 @@
       "Jason"
     ],
     "summary": "A sample capstone portfolio that demonstrates how teams should fill in manifest.json and structure their README for the gallery.",
-    "thumbnail": "data/thumbnails/Yen-group9-example-capstone-portfolio.svg",
+    "thumbnail": "data/thumbnails/Yen-group9-example-capstone-portfolio.png",
     "thumbnail_repo_path": "assets/creation_of_robot.png",
     "keywords": [
       "SLAM",
@@ -234,7 +234,7 @@
       "Richard Zhou"
     ],
     "summary": "A LiDAR and camera based robot that assembles and delivers a robot through an obstacle course",
-    "thumbnail": "data/thumbnails/Yen-group4-project-nuevo.svg",
+    "thumbnail": "data/thumbnails/Yen-group4-project-nuevo.jpeg",
     "thumbnail_repo_path": "robot_team.jpeg",
     "keywords": [
       "LiDAR",
