@@ -127,7 +127,7 @@
       "Sophia Wang"
     ],
     "summary": "An autonomous, ROS 2-powered rear-wheel drive robot featuring a sideways manipulator for drive-by burger assembly, LAPF obstacle avoidance, and biometric customer delivery.",
-    "thumbnail": "data/thumbnails/Yen-group2-project-nuevo.svg",
+    "thumbnail": "data/thumbnails/Yen-group2-project-nuevo.png",
     "thumbnail_repo_path": "assets/IMG_3436.png",
     "keywords": [
       "ROS 2",
