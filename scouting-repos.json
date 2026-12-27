@@ -102,6 +102,91 @@
         "Computer Vision",
         "Mobile Manipulation"
       ]
+    },
+    {
+      "repo": "yebrian1/Project-NUEVO",
+      "repo_url": "https://github.com/yebrian1/Project-NUEVO",
+      "default_branch": "main",
+      "stars": 0,
+      "updated_at": "2026-06-13T03:59:56Z",
+      "known": true,
+      "slug": "Yen-group4-project-nuevo",
+      "year": 2026,
+      "section": "Yen",
+      "group": 4,
+      "title": "Ultimate Burger Assembling and Delivering Robot",
+      "authors": [
+        "Sanjith Menon",
+        "Brian Ye",
+        "Mihir Kulkarni",
+        "Duc Hoang",
+        "Ivy Ma",
+        "Nathan Chu",
+        "Richard Zhou"
+      ],
+      "summary": "A LiDAR and camera based robot that assembles and delivers a robot through an obstacle course",
+      "thumbnail_repo_path": "robot_team.jpeg",
+      "keywords": [
+        "LiDAR",
+        "Obstacle Avoidance",
+        "Computer Vision"
+      ]
+    },
+    {
+      "repo": "jkep-chun/Project-NUEVO",
+      "repo_url": "https://github.com/jkep-chun/Project-NUEVO",
+      "default_branch": "mae162de_sp26",
+      "stars": 1,
+      "updated_at": "2026-07-03T01:42:51Z",
+      "known": true,
+      "slug": "Yen-group7-project-nuevo",
+      "year": 2026,
+      "section": "Yen",
+      "group": 7,
+      "title": "Group 7 Capstone Portfolio",
+      "authors": [
+        "Aren Adamian",
+        "Jacob Chun",
+        "Nima Elyasi",
+        "Alex Kano",
+        "Inderpreet Singh",
+        "Devin VonTickner"
+      ],
+      "summary": "An autonomous differential-drive 'burger' assembly and delivery rover.",
+      "thumbnail_repo_path": "assets/robot.jpg",
+      "keywords": [
+        "AMCL",
+        "CV",
+        "LAPF Path Planning"
+      ]
+    },
+    {
+      "repo": "colinalchoy-cell/Project-NUEVO",
+      "repo_url": "https://github.com/colinalchoy-cell/Project-NUEVO",
+      "default_branch": "main",
+      "stars": 0,
+      "updated_at": "2026-06-15T22:46:12Z",
+      "known": true,
+      "slug": "Yen-group8-project-nuevo",
+      "year": 2026,
+      "section": "Yen",
+      "group": 8,
+      "title": "Group 8 Example Capstone Portfolio",
+      "authors": [
+        "Colin Choy",
+        "Allison Liu",
+        "Scott Bloom",
+        "Oscar Platt",
+        "Sheryl Anand",
+        "Elizabeth van Blommestein"
+      ],
+      "summary": "Group 8 Autonomous Burger Robot",
+      "thumbnail_repo_path": "ros2_ws/src/robot/Group 8 Burger Bot.png",
+      "keywords": [
+        "SLAM",
+        "LiDAR",
+        "Goes very fast"
+      ]
     }
   ],
   "skipped_repos": [
@@ -123,11 +208,6 @@
     {
       "repo": "cheeseian/Project-NUEVO",
       "repo_url": "https://github.com/cheeseian/Project-NUEVO",
-      "reason": "manifest.json not found"
-    },
-    {
-      "repo": "colinalchoy-cell/Project-NUEVO",
-      "repo_url": "https://github.com/colinalchoy-cell/Project-NUEVO",
       "reason": "manifest.json not found"
     },
     {
@@ -163,11 +243,6 @@
     {
       "repo": "jaytab5437-alt/Group-6-Project-NUEVO-",
       "repo_url": "https://github.com/jaytab5437-alt/Group-6-Project-NUEVO-",
-      "reason": "manifest.json not found"
-    },
-    {
-      "repo": "jkep-chun/Project-NUEVO",
-      "repo_url": "https://github.com/jkep-chun/Project-NUEVO",
       "reason": "manifest.json not found"
     },
     {
@@ -223,11 +298,6 @@
     {
       "repo": "yangjimmy/Project-NUEVO",
       "repo_url": "https://github.com/yangjimmy/Project-NUEVO",
-      "reason": "manifest.json not found"
-    },
-    {
-      "repo": "yebrian1/Project-NUEVO",
-      "repo_url": "https://github.com/yebrian1/Project-NUEVO",
       "reason": "manifest.json not found"
     }
   ]
